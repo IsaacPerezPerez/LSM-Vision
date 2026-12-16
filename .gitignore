@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LSM-Vision local artifacts
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.toml
+/data/*
+!/data/.gitkeep
+/models/*.joblib
+/models/*.pkl
+/models/*.task
+/results/*
+!/results/.gitkeep
+*.part
+*.tmp
+*.7z
+*.zip
